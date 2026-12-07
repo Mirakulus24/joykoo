@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joykook Africa | LiFePO4 Battery &amp; Energy Storage Solutions</title>
+  <meta name="description" content="Joykook Africa provides high-performance LiFePO4 batteries, residential energy storage systems, all-in-one solar solutions, and commercial ESS containers across Africa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Joykook Africa Home">
+        <img src="image/logo.png" width="150" height="30" aria-hidden="true">
+        </svg>
+        <div class="logo-text">
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="#about" class="nav-link">
+              About Us
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="#about">Company Profile</a></li>
+              <li><a href="#metrics">Capacity &amp; Reach</a></li>
+              <li><a href="#certifications">Quality Certifications</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#applications" class="nav-link">
+              Applications
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="#applications" data-tab-jump="0">12.8V &amp; 25.6V LiFePO4 Battery</a></li>
+              <li><a href="#applications" data-tab-jump="1">Home Energy Storage Battery</a></li>
+              <li><a href="#applications" data-tab-jump="2">All-in-One Battery System</a></li>
+              <li><a href="#applications" data-tab-jump="3">Commercial ESS Container</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Search products">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+
+        <div class="lang-switcher">
+          <button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false">
+            <span>EN</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="lang-dropdown">
+            <a href="#home" class="active">English (EN)</a>
+            <a href="#home">Français (FR)</a>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Get a Quote</a>
+
+        <!-- Mobile Hamburger Trigger -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-header">
+      <span class="logo-main">JOYKOOK AFRICA</span>
+      <button type="button" class="icon-btn" id="mobileCloseBtn" aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li class="mobile-accordion">
+        <button type="button" class="mobile-accordion-trigger">
+          <span>About Us</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="mobile-sublist">
+          <li><a href="#about" class="mobile-link">Company Profile</a></li>
+          <li><a href="#metrics" class="mobile-link">Capacity &amp; Reach</a></li>
+          <li><a href="#certifications" class="mobile-link">Quality Certifications</a></li>
+        </ul>
+      </li>
+      <li class="mobile-accordion">
+        <button type="button" class="mobile-accordion-trigger">
+          <span>Applications</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="mobile-sublist">
+          <li><a href="#applications" class="mobile-link" data-tab-jump="0">12.8V &amp; 25.6V LiFePO4 Battery</a></li>
+          <li><a href="#applications" class="mobile-link" data-tab-jump="1">Home Energy Storage Battery</a></li>
+          <li><a href="#applications" class="mobile-link" data-tab-jump="2">All-in-One Battery System</a></li>
+          <li><a href="#applications" class="mobile-link" data-tab-jump="3">Commercial ESS Container</a></li>
+        </ul>
+      </li>
+      <li><a href="#contact" class="mobile-link">Contact Us</a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <a href="#contact" class="btn btn-primary btn-block mobile-link">Request Product Catalog</a>
+    </div>
+  </aside>
+
+  <!-- Search Overlay Modal -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search Products">
+    <div class="search-modal">
+      <form class="search-form" id="searchForm">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="search" id="searchInput" placeholder="Search LiFePO4 batteries, 5kWh wall packs, ESS containers..." autocomplete="off">
+        <button type="submit" class="btn btn-primary btn-sm">Search</button>
+        <button type="button" class="icon-btn" id="searchCloseBtn" aria-label="Close search">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </form>
+      <p class="search-hint" id="searchFeedback">Popular: 12.8V 100Ah, Home ESS, Stackable All-in-One, Microgrid Container</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= HERO CAROUSEL ================= -->
+    <section class="hero" id="home" aria-label="Featured Energy Solutions">
+      <div class="hero-slides" id="heroSlides">
+        <!-- Slide 1 -->
+        <article class="hero-slide active" style="--slide-bg: linear-gradient(125deg, #071322 0%, #0E2A47 55%, #005C3B 100%);">
+          <div class="hero-grid-pattern"></div>
+          <div class="container hero-content">
+            <div class="hero-text">
+              <span class="hero-badge">NEXT-GEN LIFEPO4 TECHNOLOGY</span>
+              <h1>Reliable Clean Power Built for African Homes &amp; Industry</h1>
+              <p>High-cycle Lithium Iron Phosphate battery systems engineered for extreme temperatures, rapid charging, and uninterrupted 24/7 power resilience.</p>
+              <div class="hero-cta-group">
+                <a href="#products" class="btn btn-primary">Explore Product Range</a>
+                <a href="#contact" class="btn btn-outline-light">Become a Distributor</a>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <svg viewBox="0 0 420 320" class="hero-illustration">
+                <rect x="70" y="30" width="280" height="250" rx="18" fill="#10253E" stroke="#00A86B" stroke-width="2.5"/>
+                <rect x="95" y="60" width="230" height="65" rx="8" fill="#0B192C" stroke="#1E3A5F"/>
+                <circle cx="125" cy="92" r="10" fill="#00A86B"/>
+                <rect x="150" y="82" width="110" height="8" rx="4" fill="#38BDF8"/>
+                <rect x="150" y="98" width="75" height="6" rx="3" fill="#64748B"/>
+                <text x="285" y="97" fill="#00A86B" font-size="14" font-weight="700">100%</text>
+                <rect x="95" y="142" width="108" height="110" rx="10" fill="#0B192C" stroke="#1E3A5F"/>
+                <text x="112" y="175" fill="#94A3B8" font-size="11">NOMINAL</text>
+                <text x="112" y="205" fill="#FFFFFF" font-size="22" font-weight="800">51.2V</text>
+                <text x="112" y="232" fill="#00A86B" font-size="12" font-weight="600">6000+ Cycles</text>
+                <rect x="217" y="142" width="108" height="110" rx="10" fill="#0B192C" stroke="#1E3A5F"/>
+                <text x="234" y="175" fill="#94A3B8" font-size="11">SMART BMS</text>
+                <text x="234" y="205" fill="#FFFFFF" font-size="22" font-weight="800">CAN/485</text>
+                <text x="234" y="232" fill="#F59E0B" font-size="12" font-weight="600">Active Balance</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="hero-slide" style="--slide-bg: linear-gradient(125deg, #09182B 0%, #16324F 60%, #1B4332 100%);">
+          <div class="hero-grid-pattern"></div>
+          <div class="container hero-content">
+            <div class="hero-text">
+              <span class="hero-badge">MODULAR RESIDENTIAL STORAGE</span>
+              <h1>Stackable All-in-One Solar &amp; Battery Systems</h1>
+              <p>Plug-and-play modular architecture with zero messy cabling. Expand capacity seamlessly from 5kWh to 30kWh as your household or office demand grows.</p>
+              <div class="hero-cta-group">
+                <a href="#applications" class="btn btn-primary">View Applications</a>
+                <a href="#about" class="btn btn-outline-light">Our Manufacturing</a>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <svg viewBox="0 0 420 320" class="hero-illustration">
+                <rect x="110" y="25" width="200" height="55" rx="10" fill="#132D4A" stroke="#38BDF8" stroke-width="2"/>
+                <text x="155" y="58" fill="#FFFFFF" font-size="14" font-weight="700">HYBRID INVERTER</text>
+                <rect x="110" y="92" width="200" height="55" rx="10" fill="#0F243C" stroke="#00A86B" stroke-width="2"/>
+                <text x="152" y="125" fill="#00A86B" font-size="14" font-weight="700">BATTERY MODULE 01</text>
+                <rect x="110" y="159" width="200" height="55" rx="10" fill="#0F243C" stroke="#00A86B" stroke-width="2"/>
+                <text x="152" y="192" fill="#00A86B" font-size="14" font-weight="700">BATTERY MODULE 02</text>
+                <rect x="110" y="226" width="200" height="55" rx="10" fill="#0F243C" stroke="#00A86B" stroke-width="2"/>
+                <text x="152" y="259" fill="#00A86B" font-size="14" font-weight="700">BATTERY MODULE 03</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="hero-slide" style="--slide-bg: linear-gradient(125deg, #07111E 0%, #102A43 55%, #78350F 100%);">
+          <div class="hero-grid-pattern"></div>
+          <div class="container hero-content">
+            <div class="hero-text">
+              <span class="hero-badge">COMMERCIAL &amp; UTILITY SCALE</span>
+              <h1>Turnkey Containerized Energy Storage (ESS)</h1>
+              <p>Custom-engineered MWh-class liquid- and air-cooled ESS containers built for mini-grids, telecom towers, factories, and commercial estates.</p>
+              <div class="hero-cta-group">
+                <a href="#contact" class="btn btn-primary">Consult an Engineer</a>
+                <a href="#products" class="btn btn-outline-light">Technical Specs</a>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <svg viewBox="0 0 420 320" class="hero-illustration">
+                <rect x="40" y="75" width="340" height="170" rx="12" fill="#10253E" stroke="#F59E0B" stroke-width="2.5"/>
+                <line x1="110" y1="75" x2="110" y2="245" stroke="#1E3A5F" stroke-width="2"/>
+                <line x1="180" y1="75" x2="180" y2="245" stroke="#1E3A5F" stroke-width="2"/>
+                <line x1="250" y1="75" x2="250" y2="245" stroke="#1E3A5F" stroke-width="2"/>
+                <line x1="320" y1="75" x2="320" y2="245" stroke="#1E3A5F" stroke-width="2"/>
+                <rect x="65" y="115" width="290" height="90" rx="8" fill="#0B192C" opacity="0.9"/>
+                <text x="115" y="155" fill="#F59E0B" font-size="16" font-weight="800">INDUSTRIAL ESS CONTAINER</text>
+                <text x="132" y="182" fill="#E2E8F0" font-size="13">500kWh – 5MWh Custom Solutions</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Slider Controls -->
+      <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Previous slide">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button type="button" class="hero-arrow next" id="heroNext" aria-label="Next slide">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Slide pagination"></div>
+    </section>
+
+    <!-- ================= PRODUCT CATEGORIES ================= -->
+    <section class="section section-light" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CORE SOLUTIONS</span>
+          <h2 class="section-title">Product Categories</h2>
+          <p class="section-subtitle">Engineered with Grade-A LiFePO4 cells and intelligent BMS protection for dependable daily cycling.</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Card 1 -->
+          <article class="product-card" data-keywords="12.8v 25.6v lifepo4 battery deep cycle rv marine solar">
+            <div class="product-thumb">
+              <svg viewBox="0 0 320 200" aria-hidden="true">
+                <rect width="320" height="200" fill="#E8F1F8"/>
+                <rect x="85" y="45" width="150" height="115" rx="10" fill="#0B192C"/>
+                <rect x="105" y="32" width="24" height="13" rx="3" fill="#00A86B"/>
+                <rect x="191" y="32" width="24" height="13" rx="3" fill="#EF4444"/>
+                <text x="115" y="102" fill="#FFFFFF" font-size="16" font-weight="700">12.8V / 25.6V</text>
+                <text x="128" y="124" fill="#00A86B" font-size="12" font-weight="600">LiFePO4 Pack</text>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>12.8V &amp; 25.6V LiFePO4 Battery</h3>
+              <p>Charge Voltage: 14.6V; Over-Voltage Disconnect: 15.0V; Float Charging: 13.8V; Low-Voltage Disconnect: 10.8V; Reconnect: 12.4V.</p>
+              <a href="#applications" class="card-link" data-tab-jump="0">
+                <span>Read More</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card" data-keywords="home energy storage battery wall mounted powerwall 5kwh 10kwh">
+            <div class="product-thumb">
+              <svg viewBox="0 0 320 200" aria-hidden="true">
+                <rect width="320" height="200" fill="#E6F4EF"/>
+                <rect x="105" y="25" width="110" height="150" rx="12" fill="#11223A" stroke="#00A86B" stroke-width="2"/>
+                <rect x="140" y="48" width="40" height="6" rx="3" fill="#00A86B"/>
+                <circle cx="160" cy="100" r="18" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+                <text x="132" y="148" fill="#FFFFFF" font-size="11" font-weight="700">HOME ESS</text>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Home Energy Storage Battery</h3>
+              <p>Prismatic LiFePO4 cells with ultra-low internal resistance, high discharge rate, long cycle life, and strict single-cell voltage consistency.</p>
+              <a href="#applications" class="card-link" data-tab-jump="1">
+                <span>Read More</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card" data-keywords="all-in-one battery system stackable modular inverter solar">
+            <div class="product-thumb">
+              <svg viewBox="0 0 320 200" aria-hidden="true">
+                <rect width="320" height="200" fill="#EDF2F7"/>
+                <rect x="100" y="24" width="120" height="34" rx="6" fill="#0B192C" stroke="#38BDF8" stroke-width="1.5"/>
+                <rect x="100" y="64" width="120" height="34" rx="6" fill="#0B192C" stroke="#00A86B" stroke-width="1.5"/>
+                <rect x="100" y="104" width="120" height="34" rx="6" fill="#0B192C" stroke="#00A86B" stroke-width="1.5"/>
+                <rect x="100" y="144" width="120" height="34" rx="6" fill="#0B192C" stroke="#00A86B" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>All-in-One Battery System</h3>
+              <p>Modular stacking design for rapid installation, effortless power and capacity expansion, reduced external wiring, and clean aesthetics.</p>
+              <a href="#applications" class="card-link" data-tab-jump="2">
+                <span>Read More</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card" data-keywords="ess container commercial industrial microgrid megawatt">
+            <div class="product-thumb">
+              <svg viewBox="0 0 320 200" aria-hidden="true">
+                <rect width="320" height="200" fill="#FEF6E7"/>
+                <rect x="55" y="55" width="210" height="95" rx="8" fill="#0B192C" stroke="#F59E0B" stroke-width="2"/>
+                <line x1="107" y1="55" x2="107" y2="150" stroke="#1E3A5F" stroke-width="2"/>
+                <line x1="160" y1="55" x2="160" y2="150" stroke="#1E3A5F" stroke-width="2"/>
+                <line x1="213" y1="55" x2="213" y2="150" stroke="#1E3A5F" stroke-width="2"/>
+                <text x="112" y="108" fill="#F59E0B" font-size="13" font-weight="700">ESS CONTAINER</text>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>ESS Container</h3>
+              <p>Turnkey containerized energy storage systems customized to project load requirements for commercial, industrial, and utility grids.</p>
+              <a href="#applications" class="card-link" data-tab-jump="3">
+                <span>Read More</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMPANY PROFILE ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">ABOUT US</span>
+          <h2 class="section-title">Company Profile</h2>
+          <p class="section-subtitle">JOYKOOK AFRICA — Reliable Clean Energy Storage Partner</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media">
+            <div class="media-card">
+              <svg viewBox="0 0 600 380" class="factory-svg" aria-label="Automated LiFePO4 Battery Production Facility">
+                <defs>
+                  <linearGradient id="facBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0B192C"/>
+                    <stop offset="100%" stop-color="#16324F"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="380" rx="16" fill="url(#facBg)"/>
+                <circle cx="500" cy="80" r="90" fill="#00A86B" opacity="0.12"/>
+                <rect x="60" y="90" width="480" height="200" rx="12" fill="#0F243C" stroke="#1E3A5F" stroke-width="2"/>
+                <rect x="95" y="130" width="110" height="120" rx="8" fill="#132D4A" stroke="#00A86B"/>
+                <rect x="245" y="130" width="110" height="120" rx="8" fill="#132D4A" stroke="#38BDF8"/>
+                <rect x="395" y="130" width="110" height="120" rx="8" fill="#132D4A" stroke="#F59E0B"/>
+                <text x="115" y="195" fill="#FFFFFF" font-size="13" font-weight="700">CELL R&amp;D</text>
+                <text x="260" y="195" fill="#FFFFFF" font-size="13" font-weight="700">BMS LAB</text>
+                <text x="415" y="195" fill="#FFFFFF" font-size="13" font-weight="700">PACK LINE</text>
+              </svg>
+              <button type="button" class="play-badge" id="factoryTourBtn" aria-label="View Facility Overview">
+                <span class="play-icon">▶</span>
+                <span>Production &amp; R&amp;D Overview</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <h3>Powering Energy Independence Across Africa</h3>
+            <p>
+              Built on over 12 years of OEM battery manufacturing and dedicated LiFePO4 cell research since 2017, <strong>Joykook Africa</strong> delivers high-safety lithium energy storage solutions tailored to residential, commercial, and off-grid environments.
+            </p>
+            <p>
+              From compact 12.8V/25.6V deep-cycle packs to modular stackable home systems and megawatt-scale ESS containers, every unit undergoes multi-stage cell grading and automated BMS testing to guarantee long service life under demanding grid and climate conditions.
+            </p>
+            <ul class="feature-checklist">
+              <li>Grade-A Prismatic &amp; 32700 LiFePO4 Cell Architecture</li>
+              <li>Universal Inverter Compatibility (CAN / RS485 Protocols)</li>
+              <li>Local Technical Support, Warranty &amp; Installer Training</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Partner With Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= METRICS & CERTIFICATIONS ================= -->
+    <section class="section section-dark" id="metrics">
+      <div class="container">
+        <!-- Key Counters -->
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="metric-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div class="metric-value"><span class="counter" data-target="12">0</span>+</div>
+            <div class="metric-label">Years Industry Experience</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="metric-value"><span class="counter" data-target="500">0</span>+</div>
+            <div class="metric-label">Global &amp; Regional Clients</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <div class="metric-value"><span class="counter" data-target="80">0</span>+</div>
+            <div class="metric-label">MW Deployed Capacity</div>
+          </div>
+        </div>
+
+        <!-- Certificates Carousel -->
+        <div class="cert-block" id="certifications">
+          <div class="section-header light">
+            <span class="section-eyebrow">QUALITY &amp; PATENTS</span>
+            <h2 class="section-title">Certificates &amp; Compliance Standards</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.72);">Click any certificate to view full-resolution patent and compliance details.</p>
+          </div>
+
+          <div class="cert-carousel-wrap">
+            <button type="button" class="cert-nav prev" id="certPrev" aria-label="Previous certificate">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+
+            <div class="cert-track" id="certTrack">
+              <button type="button" class="cert-card" data-cert-title="Utility Model Patent — Heated Smart Energy Storage System (ZL 2020 2 2633710.1)">
+                <div class="cert-img-frame">
+                  <img src="image/01.jpg" alt="Utility Model Patent Certificate No. 15061800" loading="lazy">
+                </div>
+                <span class="cert-caption">Patent No. CN 215120157 U</span>
+              </button>
+
+              <button type="button" class="cert-card" data-cert-title="Utility Model Patent — Portable Storage Control Circuit (ZL 2020 2 2633709.9)">
+                <div class="cert-img-frame">
+                  <img src="image/02.jpg" alt="Utility Model Patent Certificate No. 15089138" loading="lazy">
+                </div>
+                <span class="cert-caption">Patent No. CN 215120156 U</span>
+              </button>
+
+              <button type="button" class="cert-card" data-cert-title="Utility Model Patent — Portable Energy Storage Power Supply (ZL 2020 2 2635651.1)">
+                <div class="cert-img-frame">
+                  <img src="image/03.jpg" alt="Utility Model Patent Certificate No. 15460713" loading="lazy">
+                </div>
+                <span class="cert-caption">Patent No. CN 215498294 U</span>
+              </button>
+
+              <button type="button" class="cert-card" data-cert-title="Utility Model Patent — Portable Power Supply System (ZL 2020 2 2620232.0)">
+                <div class="cert-img-frame">
+                  <img src="image/04.jpg" alt="Utility Model Patent Certificate No. 14362440" loading="lazy">
+                </div>
+                <span class="cert-caption">Patent No. CN 214380143 U</span>
+              </button>
+
+              <button type="button" class="cert-card" data-cert-title="Utility Model Patent — Movable Spliceable Smart ESS (ZL 2020 2 2633995.9)">
+                <div class="cert-img-frame">
+                  <img src="image/05.jpg" alt="Utility Model Patent Certificate No. 14353450" loading="lazy">
+                </div>
+                <span class="cert-caption">Patent No. CN 214380144 U</span>
+              </button>
+
+              <button type="button" class="cert-card active" data-cert-title="ISO 9001:2015 Quality Management System Certification">
+                <div class="cert-img-frame">
+                  <img src="image/06.jpg" alt="ISO 9001:2015 Quality Management System Certificate" loading="lazy">
+                </div>
+                <span class="cert-caption">ISO 9001:2015 Certified</span>
+              </button>
+
+              <button type="button" class="cert-card" data-cert-title="Bureau of Indian Standards (BIS) Licence — IS 16046 / IEC 62133-2">
+                <div class="cert-img-frame">
+                  <img src="image/07.jpg" alt="Bureau of Indian Standards Lithium Cells Licence" loading="lazy">
+                </div>
+                <span class="cert-caption">BIS / IEC 62133-2 Licence</span>
+              </button>
+            </div>
+
+            <button type="button" class="cert-nav next" id="certNext" aria-label="Next certificate">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE APPLICATION SHOWCASE ================= -->
+    <section class="section section-light" id="applications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">DEPLOYMENT SCENARIOS</span>
+          <h2 class="section-title">Application Solutions</h2>
+          <p class="section-subtitle">Select a system architecture below to inspect real-world deployment specs and ideal use cases.</p>
+        </div>
+
+        <!-- 4 Synced Selector Tabs -->
+        <div class="app-tabs" role="tablist" aria-label="Application Categories">
+          <button type="button" class="app-tab active" role="tab" aria-selected="true" data-app-index="0">
+            <span class="app-tab-num">01</span>
+            <span class="app-tab-title">12.8V &amp; 25.6V LiFePO4</span>
+            <span class="app-tab-cta">Learn More &gt;</span>
+          </button>
+          <button type="button" class="app-tab" role="tab" aria-selected="false" data-app-index="1">
+            <span class="app-tab-num">02</span>
+            <span class="app-tab-title">Home Energy Storage</span>
+            <span class="app-tab-cta">Learn More &gt;</span>
+          </button>
+          <button type="button" class="app-tab" role="tab" aria-selected="false" data-app-index="2">
+            <span class="app-tab-num">03</span>
+            <span class="app-tab-title">All-in-One System</span>
+            <span class="app-tab-cta">Learn More &gt;</span>
+          </button>
+          <button type="button" class="app-tab" role="tab" aria-selected="false" data-app-index="3">
+            <span class="app-tab-num">04</span>
+            <span class="app-tab-title">ESS Container</span>
+            <span class="app-tab-cta">Learn More &gt;</span>
+          </button>
+        </div>
+
+        <!-- Synced Preview Panel -->
+        <div class="app-panel" id="appPanel" role="tabpanel">
+          <div class="app-panel-visual" id="appVisual"></div>
+          <div class="app-panel-details">
+            <span class="app-tag" id="appTag">DEEP-CYCLE SERIES</span>
+            <h3 id="appTitle">12.8V &amp; 25.6V LiFePO4 Drop-In Replacement Batteries</h3>
+            <p id="appDesc">Designed to replace traditional lead-acid banks with 4x longer lifespan, 50% lighter weight, and Bluetooth/BMS monitoring for solar street lighting, telecom backup, RVs, and marine vessels.</p>
+            <div class="app-specs-grid" id="appSpecs"></div>
+            <a href="#contact" class="btn btn-primary">Request Datasheet</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT / INQUIRY SECTION ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-info">
+            <span class="section-eyebrow">GET IN TOUCH</span>
+            <h2>Start Your Solar &amp; Storage Project</h2>
+            <p>Need pricing for bulk distributor orders, residential installations, or custom commercial ESS containers? Our engineering team responds within 24 hours.</p>
+            <div class="contact-details">
+              <div class="contact-row">
+                <strong>Regional Office:</strong>
+                <span>Victoria Island, Lagos, Nigeria</span>
+              </div>
+              <div class="contact-row">
+                <strong>Email Inquiries:</strong>
+                <span>sales@joykookafrica.com</span>
+              </div>
+              <div class="contact-row">
+                <strong>Business Hours:</strong>
+                <span>Mon – Sat: 8:00 AM – 6:00 PM (WAT)</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" required placeholder="e.g. Chinedu Okafor">
+              </div>
+              <div class="form-group">
+                <label for="email">Work Email *</label>
+                <input type="email" id="email" name="email" required placeholder="name@company.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="interest">Product Interest</label>
+              <select id="interest" name="interest">
+                <option value="12.8V / 25.6V LiFePO4 Battery">12.8V / 25.6V LiFePO4 Battery</option>
+                <option value="Home Energy Storage Battery">Home Energy Storage Battery (5kWh–15kWh)</option>
+                <option value="All-in-One Battery System">All-in-One Stackable Battery System</option>
+                <option value="Commercial ESS Container">Commercial / Industrial ESS Container</option>
+                <option value="Distributor Partnership">Authorized Distributor Partnership</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details *</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Tell us your target capacity (kWh/MWh), location, or quantity..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          <svg class="logo-mark" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#00A86B"/>
+            <path d="M20.5 7L11 20H18L15.5 29L25 16H18L20.5 7Z" fill="#FFFFFF"/>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-main">JOYKOOK</span>
+            <span class="logo-sub">AFRICA ENERGY</span>
+          </div>
+        </a>
+        <p>Delivering safe, long-life LiFePO4 energy storage systems for homes, businesses, and microgrids across Africa.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Company Profile</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#applications" data-tab-jump="0">12.8V &amp; 25.6V LiFePO4</a></li>
+          <li><a href="#applications" data-tab-jump="1">Home Energy Storage</a></li>
+          <li><a href="#applications" data-tab-jump="2">All-in-One Battery System</a></li>
+          <li><a href="#applications" data-tab-jump="3">Commercial ESS Container</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <p class="footer-contact-text">Lagos, Nigeria<br>sales@joykookafrica.com</p>
+        <div class="social-links">
+          <a href="#contact" aria-label="LinkedIn">in</a>
+          <a href="#contact" aria-label="YouTube">YT</a>
+          <a href="#contact" aria-label="Facebook">f</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear"></span> Joykook Africa Energy Solutions. All rights reserved.</p>
+        <p>Clean Power &bull; Smart Storage</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="cert-lightbox" id="certLightbox" role="dialog" aria-modal="true" aria-label="Certificate Preview">
+    <div class="cert-lightbox-dialog">
+      <div class="cert-lightbox-bar">
+        <span id="certLightboxTitle">Certificate Preview</span>
+        <button type="button" class="icon-btn" id="certLightboxClose" aria-label="Close certificate preview">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="cert-lightbox-body">
+        <img id="certLightboxImg" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
